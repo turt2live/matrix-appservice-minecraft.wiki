@@ -2,6 +2,19 @@ Below is a table of known Minecraft server software and the bridge's capability 
 
 Please open an issue if there is some server software you use not listed below. Anything not explicitly listed as supported below is not supported. This includes Minecraft versions not listed.
 
+## List of server software
+
+* [Vanilla](#vanilla)
+* [Glowstone](#glowstone)
+* [Sponge Vanilla](#sponge-vanilla)
+* [Sponge Forge](#sponge-forge)
+* [Minecraft Forge](#minecraft-forge)
+* [BungeeCord](#bungeecord)
+* [Waterfall](#waterfall)
+* [Paper](#paper)
+* [Spigot](#spigot)
+* [LilyPad](#lilypad)
+
 ## [Vanilla](https://minecraft.net)
 
 | Minecraft Version | Supported by bot | Supported by plugin |
