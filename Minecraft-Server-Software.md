@@ -14,6 +14,7 @@ Please open an issue if there is some server software you use not listed below. 
 * [Paper](#paper)
 * [Spigot](#spigot)
 * [LilyPad](#lilypad)
+* [Cuberite](#cuberite)
 
 ## [Vanilla](https://minecraft.net)
 
