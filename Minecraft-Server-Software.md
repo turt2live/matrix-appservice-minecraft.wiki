@@ -74,23 +74,23 @@ Please open an issue if there is some server software you use not listed below. 
 
 | Minecraft Version | Supported by bot | Supported by plugin |
 |-------------------|------------------|---------------------|
-| 1.10              | Yes              | Planned             |
-| 1.10.1            | Yes              | Planned             |
-| 1.10.2            | Yes              | Planned             |
-| 1.11              | Yes              | Planned             |
-| 1.11.1            | Yes              | Planned             |
-| 1.11.2            | Yes              | Planned             |
+| 1.10              | Yes              | N/A                 |
+| 1.10.1            | Yes              | N/A                 |
+| 1.10.2            | Yes              | N/A                 |
+| 1.11              | Yes              | N/A                 |
+| 1.11.1            | Yes              | N/A                 |
+| 1.11.2            | Yes              | N/A                 |
 
 ## [Waterfall](https://aquifermc.org/pages/about-waterfall/)
 
 | Minecraft Version | Supported by bot | Supported by plugin |
 |-------------------|------------------|---------------------|
-| 1.10              | Yes              | Planned             |
-| 1.10.1            | Yes              | Planned             |
-| 1.10.2            | Yes              | Planned             |
-| 1.11              | Yes              | Planned             |
-| 1.11.1            | Yes              | Planned             |
-| 1.11.2            | Yes              | Planned             |
+| 1.10              | Yes              | N/A                 |
+| 1.10.1            | Yes              | N/A                 |
+| 1.10.2            | Yes              | N/A                 |
+| 1.11              | Yes              | N/A                 |
+| 1.11.1            | Yes              | N/A                 |
+| 1.11.2            | Yes              | N/A                 |
 
 ## [Paper](https://aquifermc.org/)
 
@@ -115,6 +115,17 @@ Please open an issue if there is some server software you use not listed below. 
 | 1.11.2            | Yes              | Planned             |
 
 ## [LilyPad](http://www.lilypadmc.org/)
+
+| Minecraft Version | Supported by bot | Supported by plugin |
+|-------------------|------------------|---------------------|
+| 1.10              | Yes              | N/A                 |
+| 1.10.1            | Yes              | N/A                 |
+| 1.10.2            | Yes              | N/A                 |
+| 1.11              | Yes              | N/A                 |
+| 1.11.1            | Yes              | N/A                 |
+| 1.11.2            | Yes              | N/A                 |
+
+## [Cuberite](https://cuberite.org/)
 
 | Minecraft Version | Supported by bot | Supported by plugin |
 |-------------------|------------------|---------------------|
